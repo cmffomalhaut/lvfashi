@@ -1,10 +1,13 @@
 node_modules
+<<<<<<< HEAD
 .pnpm-store
 dist
 
 .omx/logs
 .omx/state
 .omx/ultragoal
+=======
+>>>>>>> e597dbe117d70b26fa3e14543f67f06e28a2e0d2
 
 .DS_Store
 Thumbs.db
